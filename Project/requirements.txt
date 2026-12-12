@@ -1,0 +1,4 @@
+- Python
+- MongoDB Atlas
+- PyMongo
+- Streamlit
