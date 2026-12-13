@@ -95,10 +95,11 @@ I also organized my aggregation pipelines to apply filtering with `$match` befor
 The project files are organized into folders to make the code easier to manage.
 
 ```text
-Project/
+advanced-database-project/
+│
 ├── app/
-│   ├── pages/
 │   └── streamlit_app.py
+│
 ├── database/
 │   ├── __init__.py
 │   ├── connection.py
@@ -106,9 +107,13 @@ Project/
 │   ├── queries.py
 │   ├── performance.py
 │   └── create_indexes.py
+│
 ├── data/
 │   └── ohio_crime_statistics.csv.csv
+│
 ├── reports/
+│   └── Project_Report.pdf
+│
 ├── .gitignore
 ├── README.md
 └── requirements.txt
