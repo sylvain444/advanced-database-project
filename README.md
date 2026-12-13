@@ -46,9 +46,13 @@ This allows MongoDB to perform the main data calculations instead of loading the
 
 ## 5. Dashboard Features
 
-The dashboard includes the following features:
+The dashboard is organized into two main tabs: **Overview** and **Crime Types Search**.
 
-1. **Overview:** Displays total offenses, crime categories, and years covered.
+### 5.1 Overview Tab
+
+The Overview tab provides a summary and analysis of Ohio crime statistics. It includes the following features:
+
+1. **Overview:** Displays the total number of offenses, crime categories, and years covered.
 2. **Offenses by Crime Category:** Compares the total offenses across different crime categories.
 3. **Offenses by Year:** Shows how the number of offenses changes over time.
 4. **Offenses by Month:** Displays the distribution of offenses across months.
@@ -57,7 +61,26 @@ The dashboard includes the following features:
 7. **Year-over-Year Crime Comparison:** Compares each year's total offenses with the previous year.
 8. **Year-over-Year Percentage Change:** Displays the percentage increase or decrease from one year to the next.
 
-The dashboard also includes filters that allow users to select a specific year, a crime category, or both. The charts and tables update based on the selected filters.
+### 5.2 Crime Types Search Tab
+
+The Crime Types Search tab allows users to search for and analyze specific crime types in the database. It includes the following features:
+
+1. **Crime Category Filter:** Allows users to select a specific crime category or search across all categories.
+2. **Crime Subcategory Search:** Allows users to enter a crime subcategory, such as Theft or Other.
+3. **Year Filter:** Allows users to limit search results to a specific year.
+4. **Month Filter:** Allows users to limit search results to a specific month.
+5. **Search Results:** Displays matching crime types and their total offenses.
+6. **Total Matching Offenses:** Calculates and displays the total offenses for the matching results.
+7. **Crime Subcategory Chart:** Visualizes the total offenses for each matching crime subcategory.
+8. **Crime Rate Summary:** Displays an offense-weighted average crime rate per 100,000 people for the matching results.
+
+### 5.3 Dashboard Filters
+
+The Overview tab includes sidebar filters that allow users to select a specific year, a crime category, or both. The charts and tables update based on the selected filters.
+
+The Crime Types Search tab provides its own category, subcategory, year, and month filters. Users can combine these filters to find specific crime records and analyze the matching results.
+
+Overall, these features make the dashboard more interactive and allow users to explore Ohio crime statistics through visualizations, comparisons, and database searches.
 
 ## 6. Database Indexing and Optimization
 
