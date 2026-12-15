@@ -171,11 +171,9 @@ pip install -r requirements.txt
 Set your MongoDB Atlas username and password in the terminal:
 
 ```cmd
-set "MONGODB_USERNAME=YOUR_MONGODB_USERNAME"
-set "MONGODB_PASSWORD=YOUR_MONGODB_PASSWORD"
+set "MONGODB_USERNAME=sndayishimiye91_db_user"
+set "MONGODB_PASSWORD=SeGFRihDohv4Y8tH"
 ```
-
-Replace the placeholders with your own credentials. Do not publish your actual password.
 
 ### Step 4: Start the dashboard
 
